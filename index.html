@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Tracker</title>
+    <link href="index.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">
+            <span id="grad">🎓</span>
+            <h1>Learning Tracker</h1>
+        </div>
+        <p class="subtitle">Track your learning progress</p>
+    </header>
+
+  
+    <div class="card">
+
+        <div class="firstcard">
+            <label>Task Title</label>
+            <input class="input" type="text" placeholder="e.g. Learn CSS Grid">
+        </div>
+
+        <div class="row">
+            <div class="firstcard">
+                <label>Category</label>
+                <select class="dropdown">
+                    <option value="Study">Study</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Assignment">Assignment</option>
+                    <option value="Project">Project</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Others">Others</option>
+                </select>
+            </div>
+            <div class="firstcard">
+                <label>Priority</label>
+                <select class="dropdown">
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="firstcard">
+            <label for="progress">Progress: <span id="progressValue">0%</span></label>
+            <input type="range" id="progress" name="progress" min="0" max="100" value="0">
+        </div>
+
+        <label id="Res">Resources</label>
+        <input class="Rtextarea" type="text" placeholder="https://example.com/resource">
+
+        <label id="Noteslabel">Notes</label>
+        <input class="Ntextarea" type="text" placeholder="add notes about the topic...">
+
+        <button class="add-btn">+ Add Task</button>
+
+    </div>
+
+
+    <div class="filter">
+        <h3 id="filterlabel">Filter & Sort</h3>
+
+        <div class="filter-group">
+            <label>Category</label>
+           
+            <select id="filterCategory">
+                <option value="all">All Topics</option>
+                <option value="Study">Study</option>
+                <option value="Coding">Coding</option>
+                <option value="Assignment">Assignment</option>
+                <option value="Project">Project</option>
+                <option value="Personal">Personal</option>
+                <option value="Others">Others</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Status</label>
+            <select id="filterStatus">
+                <option value="all">All Tasks</option>
+                <option value="active">In Progress</option>
+                <option value="completed">Completed</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Sort By</label>
+            <select id="sortBy">
+                <option value="priority">Priority</option>
+                <option value="date">Created Date</option>
+                <option value="progress">Progress</option>
+        
+            </select>
+        </div>
+         </div>
+        <div class="addtask">
+    <ul id="taskList"></ul>
+</div>
+    
+    <script src="script.js"></script>
+
+   </body>
+   </html>
